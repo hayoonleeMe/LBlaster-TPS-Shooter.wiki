@@ -2,8 +2,6 @@
 
 # Game Features
 [Weapon](https://github.com/hayoonleeMe/LBlaster-TPS-Shooter/wiki/Weapon)
-
-* Weapon
-* Combat
-* Miscellaneous
-* Session
+[Combat](https://github.com/hayoonleeMe/LBlaster-TPS-Shooter/wiki/Combat)
+[Miscellaneous](https://github.com/hayoonleeMe/LBlaster-TPS-Shooter/wiki/Miscellaneous)
+[Session](https://github.com/hayoonleeMe/LBlaster-TPS-Shooter/wiki/Session)
